@@ -1,0 +1,6 @@
+flask>=3.0
+ollama>=0.4
+psutil>=5.9
+pyperclip>=1.8
+mss>=9.0
+requests>=2.31
